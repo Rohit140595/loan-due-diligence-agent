@@ -8,3 +8,4 @@ venv/
 .pytest_cache/
 db/loan_data.db
 db/chroma/
+INTERVIEW_PREP.md
