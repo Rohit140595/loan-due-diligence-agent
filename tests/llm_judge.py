@@ -68,7 +68,6 @@ def judge_grounding(tool_calls: list, summary: str) -> dict:
     response = _client.messages.create(
         model=_MODEL,
         max_tokens=1024,
-        temperature=0,
         messages=[
             {
                 "role": "user",

@@ -150,7 +150,7 @@ with open("strategy.md") as f:
 # bind_tools() is the LangChain equivalent of passing `tools=TOOLS` to
 # client.messages.create() in agent.py -- it tells the model which
 # tools are available and lets it request them in its responses.
-llm = ChatAnthropic(model="claude-sonnet-4-6", temperature=0).bind_tools(TOOLS)
+llm = ChatAnthropic(model="claude-sonnet-4-6").bind_tools(TOOLS)
 
 
 def call_model(state: MessagesState):
