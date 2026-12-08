@@ -45,7 +45,7 @@ def test_clean_applicant_stops_with_minimal_investigation():
     investigation rather than pulling every available tool.
 
     Threshold is "<=4" rather than an exact count: LLM agents have some
-    run-to-run variance even at temperature=0, so this allows minor
+    run-to-run variance (sampling uses the API default), so this allows minor
     fluctuation while still catching a real regression (e.g. the agent
     calling all 7 tools regardless of how clean the signals are).
     """

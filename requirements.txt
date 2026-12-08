@@ -1,4 +1,4 @@
-anthropic
+anthropic>=2
 python-dotenv
 fastapi
 uvicorn
